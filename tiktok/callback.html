@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex">
+<title>Conectando ao painel…</title><link rel="stylesheet" href="../estilo.css"></head>
+<body><main>
+<h1>Conectando ao painel…</h1>
+<p>Esta página só devolve a autorização ao painel que roda no seu computador. Ela não guarda nada.</p>
+<p>Se nada acontecer, confira se o painel está aberto e <a id="l" href="#">clique aqui</a>.</p>
+<script>
+  // Repassa ?code=…&state=… (ou ?error=…) para o painel local. Nada é enviado a outro lugar.
+  var destino = 'http://127.0.0.1:8765/api/social/tiktok/callback' + location.search;
+  document.getElementById('l').href = destino;
+  location.replace(destino);
+</script>
+</main></body></html>
